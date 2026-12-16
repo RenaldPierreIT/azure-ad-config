@@ -34,6 +34,8 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h3>Setup Resources in Azure</h3>
 </div>
 
+<br>
+
 Create the Domain Controller VM (Windows Server 2022) name it **DC-1**.
 
 <!--Replace Pic 1--> 
