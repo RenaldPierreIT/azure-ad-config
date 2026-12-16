@@ -202,8 +202,6 @@ Log in to **Client-1** as `myadproject.com\jane_admin` and open System Propertie
 Log in to **DC-1** as jane_admin and open **PowerShell ISE** as an administrator. 
 Create a new file and paste the contents of the provided PowerShell <a href="https://github.com/RenaldPierreIT/azure-ad-config/blob/main/adscript.ps1">Script</a> into it.
 
-**Script**: [Script](https://github.com/RenaldPierreIT/azure-ad-config/blob/main/adscript.ps1)
-
 <!--Replace Pic 22--> 
 <img src="https://i.imgur.com/0i8uApf.png" height="75%" width="100%" alt="create users script"/>
 
