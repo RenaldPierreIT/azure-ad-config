@@ -86,8 +86,6 @@ Return to **Client-1** and verify that the ping to **DC-1** is successful.
 <!--Replace Pic 8--> 
 <img src="https://i.imgur.com/8o3OfjY.png" height="75%" width="100%" alt="ping success"/>
 
-<br />
-
 <h3 align="center">Install Active Directory</h3>
 
 <br />
