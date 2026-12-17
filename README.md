@@ -205,5 +205,6 @@ Run the PowerShell script and observe the new user accounts being created in Act
 <img width="2846" height="1800" alt="Pic26" src="https://github.com/user-attachments/assets/b3c4d5ae-f1a0-4198-bd2a-0a1487e399f2" />
 
 <br />
+<br />
 
 <p>This officially concludes the Active Directory tutorial.</p>
